@@ -1,0 +1,7 @@
+.venv/
+.packages/
+.cache/
+.ipynb_checkpoints/
+__pycache__/
+data/
+artifacts/
