@@ -1,0 +1,12 @@
+.venv/
+venv/
+data/
+artifacts/
+catboost_info/
+.cache/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+Thumbs.db
